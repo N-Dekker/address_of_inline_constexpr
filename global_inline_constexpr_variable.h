@@ -1,0 +1,1 @@
+inline constexpr auto global_inline_constexpr_variable = 42;
